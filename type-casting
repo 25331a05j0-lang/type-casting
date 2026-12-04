@@ -1,0 +1,16 @@
+# Program to illustrate type conversion
+a = 10
+b = 20.5
+c = "30"
+x = float(a)
+y = int(b)
+z = int(c)
+p = str(a)
+print("Integer to Float:", x)
+print("Float to Integer:", y)
+print("String to Integer:", z)
+print("Integer to String:", p)
+print("Type of x:", type(x))
+print("Type of y:", type(y))
+print("Type of z:", type(z))
+print("Type of p:", type(p))
